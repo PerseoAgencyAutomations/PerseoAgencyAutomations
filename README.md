@@ -12,10 +12,6 @@ Teste com 40 documentos: decisão certa em 39, nenhum lançamento errado sem rev
 Você informa o nicho e a cidade e recebe os negócios que valem uma ligação, cada um com o trecho do site ou da avaliação que justifica a escolha. O código confere esse trecho na fonte e decide. O lead aprovado vira empresa e tarefa no HubSpot, e o custo de cada chamada de IA fica registrado no Postgres.
 Teste com 40 negócios reais: 39 certos e nenhum lead sem evidência. Uma injeção de prompt plantada numa avaliação não teve efeito.
 
-**[business-case-automacao](https://github.com/PerseoAgencyAutomations/business-case-automacao)**
-A anotação da reunião de descoberta vira um business case de uma página, com horas liberadas, economia, preço e payback. A IA só encaixa as respostas no questionário; todas as contas são feitas em código.
-Teste com 12 reuniões fictícias: resultado igual à referência em Python nas 12 e 3.248 de 3.248 casos certos na checagem de paridade.
-
 **[n8n-nodes-jev-gate](https://github.com/PerseoAgencyAutomations/n8n-nodes-jev-gate)**
 Nó da comunidade do n8n, publicado no npm, para o Jev, o modelo de decisão da TypeSafe. O Jev devolve uma probabilidade para cada opção; o nó segue só as respostas acima do limite de confiança e manda o restante para revisão. Também calibra esse limite com exemplos rotulados do próprio usuário.
 Testes de setembro de 2026: agrupar 24 mensagens por chamada reduziu o custo por decisão à metade sem alterar as decisões confiantes e, com conteúdo que confundia o modelo, o limite de 0,95 segurou todos os erros.
@@ -40,6 +36,6 @@ n8n · Python · SQL (PostgreSQL, Supabase) · JavaScript · TypeScript · Claud
 
 ## Formação
 
-Bacharelado em Ciência de Dados na Univesp, em andamento (conclusão prevista para 2027). SP, Brasil, GMT-3.
+Bacharelado em Ciência de Dados na Univesp, de 2022 a 2026. SP, Brasil, GMT-3.
 
 [LinkedIn](https://www.linkedin.com/in/antonio-ramos-731934432/)
